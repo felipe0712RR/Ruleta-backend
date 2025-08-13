@@ -1,0 +1,16 @@
+{
+  "name": "ruleta-backend",
+  "version": "1.0.0",
+  "description": "El juego de la ruleta",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "json"
+  ],
+  "author": "andres felipe rojas rico",
+  "license": "ISC"
+}
