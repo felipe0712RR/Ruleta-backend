@@ -2,9 +2,10 @@
   "name": "ruleta-backend",
   "version": "1.0.0",
   "description": "El juego de la ruleta",
-  "main": "index.js",
+  "type": "module",
+  "main": "index.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --env-file .env --watch ./src/index.mjs"
   },
   "keywords": [
     "node",
@@ -12,5 +13,22 @@
     "json"
   ],
   "author": "andres felipe rojas rico",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felipe0712RR/Ruleta-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/felipe0712RR/Ruleta-backend/issues"
+  },
+  "homepage": "https://github.com/felipe0712RR/Ruleta-backend#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
