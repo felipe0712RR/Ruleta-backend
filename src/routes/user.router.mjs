@@ -1,9 +1,9 @@
 import express from 'express';
-import { createUsers, getAllUsers } from '../controllers/user.controller.mjs';
+import { createUser, getAllUsers } from '../controller/user.controller.mjs';
 
 const router = express.Router();
 
-router.post('/api/users', createUsers);
+router.post('/api/users', createUser);
 router.get('/api/users', getAllUsers)
 
 
